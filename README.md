@@ -85,6 +85,10 @@ Campaign OGG files managed by Quantum NMP are stored under the app-private Andro
 
 The custom request headers identify the wrapper to the web application, but they are intentionally documented as client markers rather than authentication because arbitrary HTTP clients can spoof static headers.
 
+## Privacy and release readiness
+
+The wrapper's native data paths and the default Game target are documented in [Privacy and device data](docs/PRIVACY.md). Every generated app needs a target-specific privacy notice and verified release disclosures; use the [privacy release checklist](docs/PRIVACY_RELEASE_CHECKLIST.md). The default Game notice does not cover independent apps.
+
 ## Build
 
 Requirements:

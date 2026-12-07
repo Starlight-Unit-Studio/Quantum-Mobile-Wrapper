@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Document native data handling and app-specific privacy release requirements (#29); flag unverified third-party cookie and download/header boundaries for acceptance. No runtime behavior or release version changed.
+
 - Added native repeating/shuffled playlist playback to Quantum NMP through `window.QuantumNMP.playPlaylist(serializedSources, shuffle)`.
 - Playlist sequencing now remains Activity-owned and survives full-page WebView navigation without recreating an HTML `<audio>` element.
 - Repeating the same playlist request is idempotent, so page bootstrap does not restart or reshuffle an already running soundtrack.
