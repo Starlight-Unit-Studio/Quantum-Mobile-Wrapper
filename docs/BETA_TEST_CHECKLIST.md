@@ -128,6 +128,12 @@ Before merge:
 - debug APK assembles successfully
 - no new unsupported-platform API call is suppressed merely to make lint green; version-specific APIs must be guarded or isolated
 
+## Privacy release acceptance
+
+- Complete [per-app privacy release checklist](PRIVACY_RELEASE_CHECKLIST.md) with the actual generated app and website/backend.
+- Verify the policy and deletion paths before registration, after logout and in the released Android app.
+- Validate cookie/DOM storage clearing and external download/header scope on devices. Do not infer server account deletion from clearing app data.
+
 ## Release identity
 
 Before public distribution, confirm:
